@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ltfgi2tfg5as"
-path="res://.godot/imported/num_8.png-ee3a473022e6094e7ef1e917f4a8e1bb.ctex"
+uid="uid://bt63sh5inm6xs"
+path="res://.godot/imported/Logo.png-ea3a2f0aec69f8c5c619316719373948.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Resources/Timer/select/num_8.png"
-dest_files=["res://.godot/imported/num_8.png-ee3a473022e6094e7ef1e917f4a8e1bb.ctex"]
+source_file="res://Resources/StartMenu/Logo.png"
+dest_files=["res://.godot/imported/Logo.png-ea3a2f0aec69f8c5c619316719373948.ctex"]
 
 [params]
 
