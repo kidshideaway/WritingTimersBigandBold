@@ -1,0 +1,32 @@
+[gd_scene load_steps=7 format=3 uid="uid://cpqc6fn0wu035"]
+
+[ext_resource type="Texture2D" uid="uid://ckcdnlu6a5ctv" path="res://Resources/Timer/button_blank/blank_normal.png" id="2_l3e7b"]
+[ext_resource type="Texture2D" uid="uid://b5ktmfp5syq15" path="res://Resources/Timer/button_blank/blank_pressed.png" id="3_h77fj"]
+[ext_resource type="Texture2D" uid="uid://bdsbqo03ks3nw" path="res://Resources/Timer/button_blank/blank_hover.png" id="4_m2yw4"]
+[ext_resource type="Texture2D" uid="uid://c07o8y7cs37w" path="res://Resources/Timer/button_blank/blank_disabled.png" id="5_jq3nw"]
+[ext_resource type="Script" uid="uid://bwtamikqicq1t" path="res://Resources/Timer/button_menu/button_menu.gd" id="5_ra288"]
+[ext_resource type="Texture2D" uid="uid://dntkc1blo6rnl" path="res://Resources/Timer/button_menu/home.png" id="6_ne88w"]
+
+[node name="MenuButton" type="Node2D"]
+script = ExtResource("5_ra288")
+
+[node name="button_menu" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(50, 50)
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("2_l3e7b")
+texture_pressed = ExtResource("3_h77fj")
+texture_hover = ExtResource("4_m2yw4")
+texture_disabled = ExtResource("5_jq3nw")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 13.0
+offset_top = 12.0
+offset_right = 37.0
+offset_bottom = 36.0
+mouse_filter = 2
+texture = ExtResource("6_ne88w")
+
+[connection signal="pressed" from="button_menu" to="." method="_on_pressed"]

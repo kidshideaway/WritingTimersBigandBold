@@ -1,0 +1,66 @@
+Big and Bold Sprint Timer - unused-file audit
+
+Scope: files under Resources. Followed resource paths and UIDs from project.godot
+and export_presets.cfg, including scene dependencies and explicit script loads.
+No missing paths were found in the traced dependency graph.
+The export presets use all_resources, so unreferenced game assets may still be packaged.
+The .godot cache, Compiled release outputs, and root editor/project tooling were excluded.
+License and documentation files can still apply to the assets they accompany.
+
+Runtime assets with no reference from the configured main scene (27)
+Resources/Player/Logo.png
+Resources/Player/Player.tres
+Resources/Scene/Characters/Character_001/Character_001.png
+Resources/Scene/Characters/Character_001/Character_001.tres
+Resources/Scene/Characters/Character_002/Character_002.png
+Resources/Scene/Characters/Character_002/Character_002.tres
+Resources/Scene/Characters/Character_003/Character_003.png
+Resources/Scene/Characters/Character_003/Character_003.tres
+Resources/Scene/Characters/Character_004/Character_004.png
+Resources/Scene/Characters/Character_004/Character_004.tres
+Resources/Scene/Characters/Character_005/Character_005.png
+Resources/Scene/Characters/Character_005/Character_005.tres
+Resources/Scene/Characters/Character_006/Character_006.png
+Resources/Scene/Characters/Character_006/Character_006.tres
+Resources/Scene/Characters/Character_007/Character_007.png
+Resources/Scene/Characters/Character_007/Character_007.tres
+Resources/Scene/Characters/Character_008/Character_008.tres
+Resources/Scene/Characters/Character_009/Character_009.tres
+Resources/Scene/Characters/Character_010/Character_010.tres
+Resources/Scene/Characters/Character_011/Character_011.png
+Resources/Scene/Characters/Character_011/Character_011.tres
+Resources/Scene/Characters/Character_012/Character_012.png
+Resources/Scene/Characters/Character_012/Character_012.tres
+Resources/Scene/Characters/Character_013/Character_013.png
+Resources/Scene/Characters/Character_013/Character_013.tres
+Resources/Scene/Characters/Character_014/Character_014.png
+Resources/Scene/Characters/Character_014/Character_014.tres
+
+Godot import and script UID files outside the runtime dependency graph (12)
+Resources/Player/Logo.png.import
+Resources/Scene/Characters/Character_001/Character_001.png.import
+Resources/Scene/Characters/Character_002/Character_002.png.import
+Resources/Scene/Characters/Character_003/Character_003.png.import
+Resources/Scene/Characters/Character_004/Character_004.png.import
+Resources/Scene/Characters/Character_005/Character_005.png.import
+Resources/Scene/Characters/Character_006/Character_006.png.import
+Resources/Scene/Characters/Character_007/Character_007.png.import
+Resources/Scene/Characters/Character_011/Character_011.png.import
+Resources/Scene/Characters/Character_012/Character_012.png.import
+Resources/Scene/Characters/Character_013/Character_013.png.import
+Resources/Scene/Characters/Character_014/Character_014.png.import
+
+Temporary scene files (6)
+Resources/StartMenu/StartMenu.tscn1824935695.tmp
+Resources/StartMenu/StartMenu.tscn1864015342.tmp
+Resources/StartMenu/button_start/button_start.tscn1921588903.tmp
+Resources/StartMenu/button_start/button_start.tscn1933208825.tmp
+Resources/StartMenu/button_start/button_start.tscn1951563865.tmp
+Resources/StartMenu/button_start/button_start.tscn1968628391.tmp
+
+Editable artwork source (1)
+Resources/Timer/button_play/button_play.xcf
+
+Asset documentation and license files (2)
+Resources/Scene/Characters/License.txt
+Resources/Scene/Characters/readme.txt

@@ -1,0 +1,39 @@
+[gd_scene load_steps=9 format=3 uid="uid://dliqtibfs4bc"]
+
+[ext_resource type="Script" uid="uid://cp6lllpiucehi" path="res://Resources/MainMap/main_map.gd" id="1_hfixl"]
+[ext_resource type="PackedScene" uid="uid://b4owql5v2bqtd" path="res://Resources/Background/SceneBackgrounds.tscn" id="4_h3xly"]
+[ext_resource type="PackedScene" uid="uid://db4rk2avsywbl" path="res://Resources/Timer/Timer.tscn" id="13_d607t"]
+[ext_resource type="PackedScene" uid="uid://dvrsvj4giw1ae" path="res://Resources/MinutesMenu/MinutesMenu.tscn" id="14_dadx6"]
+[ext_resource type="PackedScene" uid="uid://bcisyc1hya04d" path="res://Resources/Sounds/MusicSettings.tscn" id="15_x1wvo"]
+[ext_resource type="PackedScene" uid="uid://cf7mdfut6hlbl" path="res://Resources/Sounds/SoundSettings.tscn" id="16_1xi6c"]
+[ext_resource type="PackedScene" uid="uid://cikyrfw1pd3qn" path="res://Resources/StartMenu/StartMenu.tscn" id="17_tnl8t"]
+[ext_resource type="Texture2D" uid="uid://bjc3c7auu1gut" path="res://Resources/Timer/select/num_1.png" id="18_mbyww"]
+
+[node name="MainMap" type="Node2D"]
+script = ExtResource("1_hfixl")
+
+[node name="SceneBackground" parent="." instance=ExtResource("4_h3xly")]
+z_index = 9
+
+[node name="Timer" parent="." instance=ExtResource("13_d607t")]
+z_index = 90
+
+[node name="MinutesMenu" parent="." instance=ExtResource("14_dadx6")]
+z_index = 90
+position = Vector2(1068, 19)
+
+[node name="MusicSettings" parent="." instance=ExtResource("15_x1wvo")]
+
+[node name="SoundSettings" parent="." instance=ExtResource("16_1xi6c")]
+
+[node name="Screen_Number" type="TextureRect" parent="."]
+z_index = 95
+offset_left = 1071.0
+offset_top = 566.0
+offset_right = 1143.0
+offset_bottom = 643.0
+texture = ExtResource("18_mbyww")
+expand_mode = 1
+
+[node name="StartMenu" parent="." instance=ExtResource("17_tnl8t")]
+z_index = 99

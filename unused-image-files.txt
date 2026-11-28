@@ -1,0 +1,12 @@
+Resources/Player/Logo.png
+Resources/Scene/Characters/Character_001/Character_001.png
+Resources/Scene/Characters/Character_002/Character_002.png
+Resources/Scene/Characters/Character_003/Character_003.png
+Resources/Scene/Characters/Character_004/Character_004.png
+Resources/Scene/Characters/Character_005/Character_005.png
+Resources/Scene/Characters/Character_006/Character_006.png
+Resources/Scene/Characters/Character_007/Character_007.png
+Resources/Scene/Characters/Character_011/Character_011.png
+Resources/Scene/Characters/Character_012/Character_012.png
+Resources/Scene/Characters/Character_013/Character_013.png
+Resources/Scene/Characters/Character_014/Character_014.png

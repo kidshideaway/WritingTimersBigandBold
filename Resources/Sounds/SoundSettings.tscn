@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cf7mdfut6hlbl"]
+
+[ext_resource type="Script" uid="uid://dpfelxirca31s" path="res://Resources/Sounds/SoundSettings.gd" id="1_t0yx7"]
+
+[node name="SoundSettings" type="Node2D"]
+script = ExtResource("1_t0yx7")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]

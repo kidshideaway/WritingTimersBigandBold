@@ -1,0 +1,72 @@
+[gd_scene load_steps=8 format=3 uid="uid://b4owql5v2bqtd"]
+
+[ext_resource type="Texture2D" uid="uid://bva1r1ann0pud" path="res://Resources/Background/l1_nebula-08.png" id="1_p1xtj"]
+[ext_resource type="Texture2D" uid="uid://ca1h2pjw1ksmw" path="res://Resources/Background/game_background_1.png" id="3_xmsie"]
+[ext_resource type="Texture2D" uid="uid://c5s7jkhn38k36" path="res://Resources/Background/game_background_2.png" id="4_2knpy"]
+[ext_resource type="Texture2D" uid="uid://flcfmimvs1ic" path="res://Resources/Background/game_background_3.png" id="5_p7nv1"]
+[ext_resource type="Texture2D" uid="uid://bc1rbo1e7dpju" path="res://Resources/Background/game_background_4.png" id="6_487gr"]
+[ext_resource type="Texture2D" uid="uid://fv4ymq32vygr" path="res://Resources/Background/l1_nebula-01.png" id="7_1xppm"]
+[ext_resource type="Texture2D" uid="uid://b64ijmtveb4ps" path="res://Resources/Background/l1_nebula-05.png" id="8_mlqdq"]
+
+[node name="SceneBackground" type="Node2D"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 1160.0
+offset_bottom = 659.0
+texture = ExtResource("1_p1xtj")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+visible = false
+offset_right = 1159.0
+offset_bottom = 658.0
+texture = ExtResource("3_xmsie")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(1159, 0)
+offset_right = 1159.0
+offset_bottom = 657.0
+texture = ExtResource("4_2knpy")
+expand_mode = 1
+
+[node name="TextureRect4" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(1159, 657)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("5_p7nv1")
+expand_mode = 1
+
+[node name="TextureRect5" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(1159, 657)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("6_487gr")
+expand_mode = 1
+
+[node name="TextureRect6" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(1159, 657)
+offset_right = 1159.0
+offset_bottom = 657.0
+texture = ExtResource("7_1xppm")
+expand_mode = 1
+
+[node name="TextureRect7" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(1159, 657)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("8_mlqdq")
+expand_mode = 1
+
+[node name="TextureRect8" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(1159, 657)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_p1xtj")
+expand_mode = 1

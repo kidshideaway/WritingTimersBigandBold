@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://cikyrfw1pd3qn"]
+
+[ext_resource type="Script" uid="uid://cpov6hb5pxgwe" path="res://Resources/StartMenu/StartMenu.gd" id="1_yvyia"]
+[ext_resource type="Texture2D" uid="uid://by37kcrkm8reg" path="res://Resources/Background/bg2.png" id="2_igmwg"]
+[ext_resource type="Texture2D" uid="uid://pcc0e6w5gcrb" path="res://Resources/StartMenu/splash.png" id="3_dkv8n"]
+[ext_resource type="PackedScene" uid="uid://bihkq4h5cdv8d" path="res://Resources/StartMenu/button_start/button_start.tscn" id="8_krwfd"]
+
+[node name="StartMenu" type="Node2D"]
+script = ExtResource("1_yvyia")
+
+[node name="BG" type="TextureRect" parent="."]
+offset_right = 1166.0
+offset_bottom = 659.0
+texture = ExtResource("2_igmwg")
+expand_mode = 1
+
+[node name="Logo" type="TextureRect" parent="."]
+offset_left = 99.0
+offset_top = 28.0
+offset_right = 853.0
+offset_bottom = 628.0
+texture = ExtResource("3_dkv8n")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="StartButton" parent="." instance=ExtResource("8_krwfd")]
+position = Vector2(933, 35)
+scale = Vector2(0.5, 0.5)

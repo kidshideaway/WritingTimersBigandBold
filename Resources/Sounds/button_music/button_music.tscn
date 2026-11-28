@@ -1,0 +1,32 @@
+[gd_scene load_steps=7 format=3 uid="uid://dx80gsjyhjrg4"]
+
+[ext_resource type="Texture2D" uid="uid://ckcdnlu6a5ctv" path="res://Resources/Timer/button_blank/blank_normal.png" id="2_7t4bi"]
+[ext_resource type="Texture2D" uid="uid://b5ktmfp5syq15" path="res://Resources/Timer/button_blank/blank_pressed.png" id="3_h0jtm"]
+[ext_resource type="Texture2D" uid="uid://bdsbqo03ks3nw" path="res://Resources/Timer/button_blank/blank_hover.png" id="4_77hdo"]
+[ext_resource type="Texture2D" uid="uid://c07o8y7cs37w" path="res://Resources/Timer/button_blank/blank_disabled.png" id="5_nerch"]
+[ext_resource type="Script" uid="uid://dehs85m3fbnw7" path="res://Resources/Sounds/button_music/button_music.gd" id="5_rl5ag"]
+[ext_resource type="Texture2D" uid="uid://ntbhiprbd582" path="res://Resources/Sounds/button_music/music.png" id="6_h0jtm"]
+
+[node name="MusicButton" type="Node2D"]
+script = ExtResource("5_rl5ag")
+
+[node name="button_music" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(50, 50)
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("2_7t4bi")
+texture_pressed = ExtResource("3_h0jtm")
+texture_hover = ExtResource("4_77hdo")
+texture_disabled = ExtResource("5_nerch")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 14.0
+offset_top = 12.0
+offset_right = 39.0
+offset_bottom = 38.0
+mouse_filter = 2
+texture = ExtResource("6_h0jtm")
+
+[connection signal="pressed" from="button_music" to="." method="_on_pressed"]

@@ -1,0 +1,298 @@
+[gd_scene load_steps=20 format=3 uid="uid://db4rk2avsywbl"]
+
+[ext_resource type="Texture2D" uid="uid://by37kcrkm8reg" path="res://Resources/Background/bg2.png" id="1_1b2hr"]
+[ext_resource type="Script" uid="uid://chw1g52wnmvdc" path="res://Resources/Timer/timer.gd" id="1_n7gj2"]
+[ext_resource type="PackedScene" uid="uid://bl6y7g3o70i46" path="res://Resources/Timer/button_play/button_play.tscn" id="4_hkwlj"]
+[ext_resource type="Texture2D" uid="uid://dlywlp2ayul5v" path="res://Resources/Scene/Icons/settings_icon.png" id="4_jatcl"]
+[ext_resource type="PackedScene" uid="uid://c4hbldslcff8m" path="res://Resources/Timer/button_pause/button_pause.tscn" id="5_dd8hw"]
+[ext_resource type="PackedScene" uid="uid://bba52kgc2g5q7" path="res://Resources/Timer/button_restart/button_restart.tscn" id="6_3o42c"]
+[ext_resource type="PackedScene" uid="uid://sybh83rs5ue8" path="res://Resources/Sounds/button_sound/button_sound.tscn" id="7_3o42c"]
+[ext_resource type="PackedScene" uid="uid://dj5vme01g4o50" path="res://Resources/Sounds/button_sound_off/button_sound_off.tscn" id="8_2mbad"]
+[ext_resource type="PackedScene" uid="uid://dx80gsjyhjrg4" path="res://Resources/Sounds/button_music/button_music.tscn" id="9_2v660"]
+[ext_resource type="Texture2D" uid="uid://hpr42xd1slu6" path="res://Resources/Timer/select/num_0.png" id="9_mogd6"]
+[ext_resource type="Texture2D" uid="uid://bjc3c7auu1gut" path="res://Resources/Timer/select/num_1.png" id="10_gn1cl"]
+[ext_resource type="PackedScene" uid="uid://cba2ytq2vb457" path="res://Resources/Sounds/button_music_off/button_music_off.tscn" id="10_keq06"]
+[ext_resource type="PackedScene" uid="uid://cpqc6fn0wu035" path="res://Resources/Timer/button_menu/button_menu.tscn" id="11_keq06"]
+[ext_resource type="Texture2D" uid="uid://c41sx4kidjg5a" path="res://Resources/Timer/select/num_2.png" id="11_uwsnp"]
+[ext_resource type="Texture2D" uid="uid://c3w28e0kbuofx" path="res://Resources/Timer/select/num_3.png" id="12_qqa57"]
+[ext_resource type="PackedScene" uid="uid://bmeomh20ut420" path="res://Resources/Timer/button_exit_game/button_exit.tscn" id="13_ad1xg"]
+[ext_resource type="Texture2D" uid="uid://crhl85850l2pw" path="res://Resources/Timer/select/num_4.png" id="13_mtaha"]
+[ext_resource type="Script" uid="uid://b75m3h8wdm0b0" path="res://Resources/Sounds/click_option_button.gd" id="19_la3fx"]
+[ext_resource type="Script" uid="uid://dfmvjtddpwh52" path="res://Resources/Sounds/music_option_button.gd" id="22_lk2c0"]
+
+[node name="Timer" type="Node2D"]
+script = ExtResource("1_n7gj2")
+
+[node name="TextureRect_BG" type="TextureRect" parent="."]
+visible = false
+custom_minimum_size = Vector2(850, 0)
+offset_right = 850.0
+offset_bottom = 341.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_1b2hr")
+expand_mode = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+offset_left = 412.0
+offset_top = 190.0
+offset_right = 689.0
+offset_bottom = 246.0
+
+[node name="BoxContainer9" type="BoxContainer" parent="HBoxContainer2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="PlayButton" parent="HBoxContainer2/BoxContainer9" instance=ExtResource("4_hkwlj")]
+
+[node name="BoxContainer10" type="BoxContainer" parent="HBoxContainer2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="PauseButton" parent="HBoxContainer2/BoxContainer10" instance=ExtResource("5_dd8hw")]
+
+[node name="BoxContainer11" type="BoxContainer" parent="HBoxContainer2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="RestartButton" parent="HBoxContainer2/BoxContainer11" instance=ExtResource("6_3o42c")]
+
+[node name="BoxContainer12" type="BoxContainer" parent="HBoxContainer2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MenuButton" parent="HBoxContainer2/BoxContainer12" instance=ExtResource("11_keq06")]
+
+[node name="BoxContainer17" type="BoxContainer" parent="HBoxContainer2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ExitGame" parent="HBoxContainer2/BoxContainer17" instance=ExtResource("13_ad1xg")]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 178.0
+offset_top = 268.0
+offset_right = 965.0
+offset_bottom = 399.0
+
+[node name="BoxContainerSpacer1" type="BoxContainer" parent="HBoxContainer"]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+
+[node name="BoxContainer" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="M_TENS" type="TextureRect" parent="HBoxContainer/BoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_mogd6")
+expand_mode = 1
+
+[node name="BoxContainer2" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="M_ONES" type="TextureRect" parent="HBoxContainer/BoxContainer2"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_mogd6")
+expand_mode = 1
+
+[node name="BoxContainer3" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/BoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="BoxContainer" type="BoxContainer" parent="HBoxContainer/BoxContainer3/VBoxContainer"]
+custom_minimum_size = Vector2(5, 5)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/BoxContainer3/VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("4_jatcl")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/BoxContainer3/VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("4_jatcl")
+expand_mode = 1
+
+[node name="BoxContainer4" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="S_TENS" type="TextureRect" parent="HBoxContainer/BoxContainer4"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_mogd6")
+expand_mode = 1
+
+[node name="BoxContainer5" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="S_ONES" type="TextureRect" parent="HBoxContainer/BoxContainer5"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_mogd6")
+expand_mode = 1
+
+[node name="BoxContainer6" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/BoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="BoxContainer" type="BoxContainer" parent="HBoxContainer/BoxContainer6/VBoxContainer"]
+custom_minimum_size = Vector2(5, 5)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/BoxContainer6/VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("4_jatcl")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/BoxContainer6/VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("4_jatcl")
+expand_mode = 1
+
+[node name="BoxContainer7" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="MS_TENS" type="TextureRect" parent="HBoxContainer/BoxContainer7"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_mogd6")
+expand_mode = 1
+
+[node name="BoxContainer8" type="BoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="MS_ONES" type="TextureRect" parent="HBoxContainer/BoxContainer8"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_mogd6")
+expand_mode = 1
+
+[node name="BoxContainerSpacer" type="BoxContainer" parent="HBoxContainer"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="."]
+offset_left = 381.0
+offset_top = 424.0
+offset_right = 730.0
+offset_bottom = 479.0
+
+[node name="BoxContainer13" type="BoxContainer" parent="HBoxContainer3"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="SoundButton" parent="HBoxContainer3/BoxContainer13" instance=ExtResource("7_3o42c")]
+
+[node name="BoxContainer14" type="BoxContainer" parent="HBoxContainer3"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="SoundButtonOff" parent="HBoxContainer3/BoxContainer14" instance=ExtResource("8_2mbad")]
+
+[node name="BoxContainerSpacer3" type="BoxContainer" parent="HBoxContainer3"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="ClickOptionButton" type="OptionButton" parent="HBoxContainer3/BoxContainerSpacer3"]
+layout_mode = 2
+toggle_mode = false
+autowrap_trim_flags = 0
+icon_alignment = 1
+selected = 1
+fit_to_longest_item = false
+allow_reselect = true
+item_count = 5
+popup/item_0/icon = ExtResource("9_mogd6")
+popup/item_0/id = 0
+popup/item_1/icon = ExtResource("10_gn1cl")
+popup/item_1/id = 1
+popup/item_2/icon = ExtResource("11_uwsnp")
+popup/item_2/id = 2
+popup/item_3/icon = ExtResource("12_qqa57")
+popup/item_3/id = 3
+popup/item_4/icon = ExtResource("13_mtaha")
+popup/item_4/id = 4
+script = ExtResource("19_la3fx")
+
+[node name="BoxContainer15" type="BoxContainer" parent="HBoxContainer3"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MusicButton" parent="HBoxContainer3/BoxContainer15" instance=ExtResource("9_2v660")]
+
+[node name="BoxContainer16" type="BoxContainer" parent="HBoxContainer3"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="MusicButtonOff" parent="HBoxContainer3/BoxContainer16" instance=ExtResource("10_keq06")]
+
+[node name="BoxContainerSpacer4" type="BoxContainer" parent="HBoxContainer3"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+
+[node name="MusicOptionButton" type="OptionButton" parent="HBoxContainer3/BoxContainerSpacer4"]
+layout_mode = 2
+toggle_mode = false
+icon_alignment = 1
+selected = 1
+fit_to_longest_item = false
+allow_reselect = true
+item_count = 5
+popup/item_0/icon = ExtResource("9_mogd6")
+popup/item_0/id = 0
+popup/item_1/icon = ExtResource("10_gn1cl")
+popup/item_1/id = 1
+popup/item_2/icon = ExtResource("11_uwsnp")
+popup/item_2/id = 2
+popup/item_3/icon = ExtResource("12_qqa57")
+popup/item_3/id = 3
+popup/item_4/icon = ExtResource("13_mtaha")
+popup/item_4/id = 4
+script = ExtResource("22_lk2c0")
+
+[connection signal="item_selected" from="HBoxContainer3/BoxContainerSpacer3/ClickOptionButton" to="HBoxContainer3/BoxContainerSpacer3/ClickOptionButton" method="_on_item_selected"]
+[connection signal="item_selected" from="HBoxContainer3/BoxContainerSpacer4/MusicOptionButton" to="HBoxContainer3/BoxContainerSpacer4/MusicOptionButton" method="_on_item_selected"]

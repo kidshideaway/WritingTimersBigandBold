@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://dkrgrlv0ngraj"]
+
+[ext_resource type="Script" uid="uid://b8k7ibvef621b" path="res://Resources/MinutesMenu/5_minutes/5_minutes.gd" id="1_pbrxx"]
+[ext_resource type="Texture2D" uid="uid://ckcdnlu6a5ctv" path="res://Resources/Timer/button_blank/blank_normal.png" id="2_vebj1"]
+[ext_resource type="Texture2D" uid="uid://b5ktmfp5syq15" path="res://Resources/Timer/button_blank/blank_pressed.png" id="3_uk5h0"]
+[ext_resource type="Texture2D" uid="uid://bdsbqo03ks3nw" path="res://Resources/Timer/button_blank/blank_hover.png" id="4_nhsrw"]
+[ext_resource type="Texture2D" uid="uid://c07o8y7cs37w" path="res://Resources/Timer/button_blank/blank_disabled.png" id="5_fjfe4"]
+
+[node name="5_minutes" type="Node2D"]
+script = ExtResource("1_pbrxx")
+
+[node name="5_minutes" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(150, 150)
+offset_right = 150.0
+offset_bottom = 150.0
+scale = Vector2(0.5, 0.5)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("2_vebj1")
+texture_pressed = ExtResource("3_uk5h0")
+texture_hover = ExtResource("4_nhsrw")
+texture_disabled = ExtResource("5_fjfe4")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="5_minutes"]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 24.0
+offset_right = 107.0
+offset_bottom = 112.0
+mouse_filter = 1
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 64
+text = "5"
+fit_content = true
+scroll_active = false
+autowrap_trim_flags = 0
+shortcut_keys_enabled = false
+
+[connection signal="pressed" from="5_minutes" to="." method="_on_pressed"]

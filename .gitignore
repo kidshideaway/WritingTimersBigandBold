@@ -1,20 +1,6 @@
-
-# Godot-specific ignores
-.import/
-export.cfg
-export_presets.cfg
-
-# Mono-specific ignores
-.mono/
-Compiled/
-HTML/
-Compiled/HTML/
-Compiled/HTML/index.html
-Compiled/Windows/
-Compiled/Linux/
-*.zip 
-*.x86_64
-*.pck
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.zip
 *.exe
 *.pck
-*.zip

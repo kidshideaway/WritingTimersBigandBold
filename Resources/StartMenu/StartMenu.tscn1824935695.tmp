@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3 uid="uid://cikyrfw1pd3qn"]
+
+[ext_resource type="Script" uid="uid://cpov6hb5pxgwe" path="res://Resources/StartMenu/StartMenu.gd" id="1_yvyia"]
+[ext_resource type="Texture2D" uid="uid://bsn3n0u1y3bxy" path="res://Resources/StartMenu/Halloween_Timer_Logo.png" id="2_dkv8n"]
+[ext_resource type="PackedScene" uid="uid://bihkq4h5cdv8d" path="res://Resources/StartMenu/button_start/button_start.tscn" id="8_krwfd"]
+[ext_resource type="PackedScene" uid="uid://bcisyc1hya04d" path="res://Resources/Sounds/MusicSettings.tscn" id="9_mmtm2"]
+[ext_resource type="PackedScene" uid="uid://cf7mdfut6hlbl" path="res://Resources/Sounds/SoundSettings.tscn" id="10_i1n3g"]
+
+[node name="StartMenu" type="Node2D"]
+script = ExtResource("1_yvyia")
+
+[node name="BG_Sky" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(1152, 648)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_dkv8n")
+expand_mode = 1
+
+[node name="StartButton" parent="." instance=ExtResource("8_krwfd")]
+position = Vector2(485, 523)
+scale = Vector2(0.5, 0.5)
+
+[node name="MusicSettings" parent="." instance=ExtResource("9_mmtm2")]
+
+[node name="SoundSettings" parent="." instance=ExtResource("10_i1n3g")]
